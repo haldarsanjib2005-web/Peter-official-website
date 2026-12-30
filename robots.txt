@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://haldarsanjib2005-web.github.io/Peter-official-website/sitemap.xml
